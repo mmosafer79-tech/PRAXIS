@@ -40,7 +40,7 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Physician",
+  "@type": ["Person", "Physician"],
   "name": "Dr. med. Mostafa Mosafer",
   "jobTitle": "Facharzt für Orthopädie und Unfallchirurgie · Wirbelsäulenchirurg",
   "medicalSpecialty": [
@@ -52,12 +52,26 @@
   "worksFor": [
     {
       "@type": "MedicalBusiness",
-      "name": "Mosafer Spine — Skoliosezentrum Rosenheim",
+      "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jahnstraße 12",
+      "postalCode": "83022",
+      "addressLocality": "Rosenheim",
+      "addressCountry": "DE"
+    },
+    "name": "Mosafer Spine — Skoliosezentrum Rosenheim",
       "url": "https://www.mosafer-spine.de/"
     },
     {
       "@type": "Hospital",
-      "name": "Klinikum Traunstein",
+      "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Cuno-Niggl-Straße 3",
+      "postalCode": "83278",
+      "addressLocality": "Traunstein",
+      "addressCountry": "DE"
+    },
+    "name": "Klinikum Traunstein",
       "department": "Skoliosechirurgie"
     }
   ],
